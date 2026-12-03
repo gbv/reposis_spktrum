@@ -16,7 +16,7 @@
 				<h3>Dokumenten-Upload</h3>
 
 				<p>Den Publikationsvorgang starten Sie durch Ihre
-					<a href="../../servlets/MCRLoginServlet?url=../content/publish/author_notes.xml">Anmeldung</a>
+					<a href="../../servlets/MCRLoginServlet?url=%2Fcontent%2Fpublish%2Fauthor_notes.xml">Anmeldung</a>
 					auf SPKtrum. Nach Erfassung und Speicherung der bibliographischen Metadaten Ihres Beitrags laden Sie bitte
 					die zugehörige Datei(en) über die Menüfelder "Aktionen" und "Hinzufügen eines Datenobjektes" in das
 					Repositorium. Bitte wählen Sie nach Möglichkeit offene, nicht-proprietäre oder weit verbreitete Dateiformate
@@ -113,7 +113,7 @@
 				<h3>Submitting documents</h3>
 				<p>
 					You start the publication process by
-					<a href="../../servlets/MCRLoginServlet?url=../content/publish/author_notes.xml">logging in</a> to SPKtrum.
+					<a href="../../servlets/MCRLoginServlet?url=%2Fcontent%2Fpublish%2Fauthor_notes.xml">logging in</a> to SPKtrum.
 					After entering and saving the bibliographic metadata of your contribution, please upload the corresponding
 					file(s) to the repository using the menu fields "Actions" and "Add a file area". If possible, please select
 					open, non-proprietary or widely used file formats, e.g. PDF (preferably as PDF/A) or MP3/4, and make sure
